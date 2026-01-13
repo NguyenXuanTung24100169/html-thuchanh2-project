@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài Tập Thiết Kế Nội Dung</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            width: 600px;
+            border: 2px double #000;
+            padding: 30px;
+            /* ĐÃ SỬA LINK ẢNH Ở ĐÂY */
+            background-image: url('https://phongvu.vn/cong-nghe/wp-content/uploads/2025/10/hinh-nen-hoa-12-1.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            
+            /* Thêm lớp phủ mờ trắng để chữ nổi bật hơn trên nền hoa */
+            background-blend-mode: overlay;
+            background-color: rgba(255, 255, 255, 0.7);
+        }
+        
+        a { text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        
+        .menu-top { color: purple; text-decoration: underline; font-style: italic; }
+        .title-red { color: red; font-weight: bold; font-size: 1.4em; margin-top: 20px; }
+        .nav-links { list-style: none; padding-left: 0; }
+        .nav-links a { color: blue; text-decoration: underline; display: block; margin-bottom: 5px; }
+        
+        .content-section { margin-left: 20px; margin-top: 20px; }
+        .content-section p { font-weight: bold; margin-bottom: 5px; }
+        
+        .back-to-top { text-align: right; margin-top: 20px; }
+        .back-to-top a { color: blue; text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+<div class="container" id="top">
+    <div>1. Kỹ thuật viên tin học</div>
+    <div>
+        <a href="ChuongTrinhDTWeb.html" target="_self" class="menu-top">2. Chuyên ngành Website</a>
+    </div>
+
+    <hr> 
+    
+    <div class="title-red">Kỹ thuật viên tin học</div>
+
+    <ul class="nav-links">
+        <li><a href="#hocphan1">Học phần I</a></li>
+        <li><a href="#hocphan2">Học phần II</a></li>
+        <li><a href="#hocphan3">Học phần III</a></li>
+    </ul>
+
+    <div class="content-section" id="hocphan1">
+        <p>I. &nbsp; Tin Học Căn Bản</p>
+        <ol style="margin-left: 20px;">
+            <li>Tổng quan cấu trúc máy tính</li>
+            <li>Hệ điều hành Windows & Internet</li>
+        </ol>
+    </div>
+
+    <div class="section-divider" style="height: 10px;"></div>
+
+    <div class="content-section" id="hocphan2">
+        <p>II. &nbsp; Tin Học Văn Phòng</p>
+        <ol style="margin-left: 20px;">
+            <li>Microsoft Word</li>
+            <li>Microsoft Excel</li>
+        </ol>
+    </div>
